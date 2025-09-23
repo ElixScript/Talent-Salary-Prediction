@@ -51,14 +51,3 @@ SHAP analysis reveals key drivers:
 - Education like "bachelor" & "university" positively impact, while "smk" lowers.  
 
 See summary plots in notebook/images for details.
-
-## References
-
-Based on:  
-- Milkovich, G., & Newman, J. (2013). *Compensation*. McGraw-Hill.  
-- Hasibuan, M. (2016). *Manajemen Sumber Daya Manusia*. Bumi Aksara.  
-- [DAC 2025 Competition Dataset](https://ifest.unpad.ac.id/)  
-- Chen, T., & Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System.  
-- Prokhorenkova, L., et al. (2018). CatBoost: Unbiased Boosting with Categorical Features.  
-
-For full citations, see the associated paper: [Makalah_DAC2025_DuoChandra+1.pdf](paper/Makalah_DAC2025_DuoChandra+1.pdf).
